@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Translator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="Translator-Container">
+        <h1>REAL-TIME LANGUAGE TRANSLATOR</h1>
+        <textarea id="input-text" placeholder="Type something here..." rows="5"></textarea>
+
+        <div class="Language-Selection">
+            <select id="source-select">
+                <option value="en">English</option>
+                <option value="es">Spanish</option>
+                <option value="fr">French</option>
+                <option value="de">German</option>
+                <option value="in">Hindi</option>
+            </select>
+
+            <select id="target-language">
+                <option value="in">Hindi</option>
+                <option value="fr">French</option>
+                <option value="es">Spanish</option>
+                <option value="de">German</option>
+                <option value="en">English</option>
+            </select>
+
+            <button id="translate-btn">TRANSLATE</button>
+        </div>
+    </div>
+
+    <div class="Output">
+        <h4>OUTPUT</h4>
+        <p id="output-text" placeholder="Translation will appear here..."></p>
+    </div>
+</body>
+</html>
